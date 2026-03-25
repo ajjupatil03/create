@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #111; color: #fff; }
+header { background: #222; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; }
+nav a { color: #fff; margin-left: 15px; text-decoration: none; }
+.btn { background: #e50914; color: #fff; padding: 8px 12px; text-decoration: none; border-radius: 4px; }
+.movies { padding: 20px; }
+.movie-list { display: flex; gap: 20px; }
+.movie { background: #333; padding: 10px; border-radius: 6px; text-align: center; }
+.movie img { max-width: 100%; border-radius: 4px; }
+.booking-section { padding: 20px; }
+.seat-container { display: grid; grid-template-columns: repeat(8, 30px); gap: 5px; margin-top: 20px; }
+.seat { width: 30px; height: 30px; background: #444; border-radius: 4px; cursor: pointer; }
+.seat.selected { background: #6feaf6; }
+.seat.occupied { background: #fff; cursor: not-allowed; }
+footer { text-align: center; padding: 10px; background: #222; margin-top: 20px; }

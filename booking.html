@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Tickets</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Book Your Seats</h1>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="booking-section">
+      <label for="movie">Select Movie:</label>
+      <select id="movie">
+        <option value="10">Avengers: Endgame ($10)</option>
+        <option value="8">Inception ($8)</option>
+        <option value="9">Joker ($9)</option>
+      </select>
+
+      <div class="seat-container" id="seatContainer"></div>
+
+      <p id="count">Seats Selected: 0</p>
+      <p id="total">Total Price: $0</p>
+
+      <a href="confirmation.html" class="btn">Confirm Booking</a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
